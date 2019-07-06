@@ -2,8 +2,6 @@
 
 Cập nhật giá sắt hộp mạ kẽm 30x60 rẻ nhất tại công ty chúng tôi . Chúng tôi cập nhật giá thép hộp mạ kẽm nhanh và chính xác nhất . Để được báo giá nhanh , khách hàng gửi đơn đặt hàng qua email : thepthanhdat24h@gmail.com . Hoặc liên hệ trực tuyến qua
 
-![Giá thép hộp](https://hopmakem.com/thep-hop-ma-kem.html)
-
 Hotline :
 0933.3336.337 - 0343.520.888 .
 
