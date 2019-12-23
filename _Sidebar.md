@@ -7,3 +7,15 @@
 [Báo giá xà gồ](https://hopmakem.com/bao-gia-xa-go-c-z-ma-kem.html)
 
 [Báo giá tôn hoa sen](https://hopmakem.com/bao-gia-ton-hoa-sen)
+
+[Giá thép Việt Nhật mới nhất](https://satthepthanhdat.com/bao-gia-thep-viet-nhat.html)
+
+[Giá thép Miền Nam mới nhất](https://satthepthanhdat.com/bao-gia-thep-mien-nam.html)
+
+[Giá thép Hòa Phát mới nhất](https://satthepthanhdat.com/bao-gia-thep-hoa-phat.html)
+
+[Giá thép Việt Úc mới nhất](https://satthepthanhdat.com/bao-gia-thep-viet-uc.html)
+
+[Giá thép Posco mới nhất](https://satthepthanhdat.com/bao-gia-thep-posco.html)
+
+[Giá thép Pomina mới nhất](https://satthepthanhdat.com/bao-gia-thep-pomina.html)
