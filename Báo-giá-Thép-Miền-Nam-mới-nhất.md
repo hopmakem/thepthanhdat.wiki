@@ -1,5 +1,5 @@
 # [Báo giá Thép Miền Nam mới nhất](https://satthepthanhdat.com/bao-gia-thep-mien-nam.html)
-Thép Thành Đạt là đại lý cấp 1 của thương hiệu Thép Miền Nam. Chúng tôi gửi tới khách hàng bảng báo giá Thép Miền Nam mới nhất năm 2020. Hotline: 0933.336.337 – 0343.502.888 gặp chị Hà.
+Thép Thành Đạt là đại lý cấp 1 của thương hiệu Thép Miền Nam. Chúng tôi gửi tới khách hàng [bảng báo giá Thép Miền Nam mới nhất](https://satthepthanhdat.com/bao-gia-thep-mien-nam.html) năm 2020. Hotline: 0933.336.337 – 0343.502.888 gặp chị Hà.
 
 Sản phẩm của công ty thép Miền Nam
 
@@ -13,6 +13,7 @@ Chi tiết giá thép Miền Nam mới nhất. Bảng giá dưới đây là b�
 ->> Khách hàng tham khảo thêm chi tiết về giá thép Việt Nhật mới nhất.
 
 [BẢNG GIÁ THÉP MIỀN NAM MỚI NHẤT](https://satthepthanhdat.com/bao-gia-thep-mien-nam.html)
+
 BẢNG GIÁ THÉP MIỀN NAM MỚI NHẤT
 [BẢNG GIÁ THÉP POMINA MỚI NHẤT](https://satthepthanhdat.com/bao-gia-thep-pomina.html)
 BẢNG GIÁ THÉP POMINA MỚI NHẤT
