@@ -23,3 +23,9 @@
 [Giá thép Posco mới nhất](https://satthepthanhdat.com/bao-gia-thep-posco.html)
 
 [Giá thép Pomina mới nhất](https://satthepthanhdat.com/bao-gia-thep-pomina.html)
+
+[Giá thép hộp Hòa Phát mới nhất](https://satthepthanhdat.com/bao-gia-thep-hop-hoa-phat.html)
+
+[Giá lưới B40 mới nhất](https://satthepthanhdat.com/bao-gia-luoi-b40.html)
+
+[Giá thép hộp mạ kẽm mới nhất](https://satthepthanhdat.com/gia-thep-hop-ma-kem.html)
