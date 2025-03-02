@@ -1,0 +1,1 @@
+**[Công ty Pentech](https://pentech.vn/)** là đơn vị chuyên thi công lắp đặt các loại **[kệ sắt](https://pentech.vn/ke-sat-v-lo/)**. Chúng tôi nhận thiết kế **[kệ siêu thị](https://pentech.vn/ke-sieu-thi/)**, [kệ trung tải](https://pentech.vn/ke-trung-tai/) cho các cửa hàng, nhà kho với đầu đủ kích thước tiêu chuẩn
